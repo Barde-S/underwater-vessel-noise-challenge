@@ -1,0 +1,19 @@
+{
+  "type": "cnn",
+  "in_channels": 3,
+  "channels": 32,
+  "blocks": 3,
+  "epochs": 20,
+  "batch_size": 256,
+  "lr": 0.001,
+  "weight_decay": 0.0001,
+  "seed": 7,
+  "simulator": "v5",
+  "prior": "P_E",
+  "n_per_generator": 10000,
+  "n_train": 80000,
+  "train_mean": 0.07492560893297195,
+  "device": "cuda",
+  "loss": "mse(y_hat, y) + 0.5 * mean_windows(sum_observed_cells(w * (s_hat - s)^2)) + 0.2 * bce(presence on detached features, y > 0)",
+  "torch": "2.11.0+cu130"
+}

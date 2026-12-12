@@ -1,0 +1,8 @@
+{
+  "k": 0.46,
+  "centre": 0.07492561091621276,
+  "criterion": "regret_vtuad",
+  "worst_fold": "vtuad+tile_full",
+  "logo_npz": "data/processed/logo2_v5_P_E.npz",
+  "rule": "share = clip(centre + k * (model - centre), 0, 1). k comes from LOGO validation and centre is the simulated training mean."
+}

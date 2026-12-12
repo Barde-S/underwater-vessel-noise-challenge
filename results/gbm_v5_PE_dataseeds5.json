@@ -1,0 +1,171 @@
+{
+  "type": "blend",
+  "rule": "D26/D27",
+  "members": [
+    {
+      "name": "v5_E_vtuadk",
+      "weight": 0.2
+    },
+    {
+      "name": "v5_E_ds1",
+      "weight": 0.2
+    },
+    {
+      "name": "v5_E_ds2",
+      "weight": 0.2
+    },
+    {
+      "name": "v5_E_ds3",
+      "weight": 0.2
+    },
+    {
+      "name": "v5_E_ds4",
+      "weight": 0.2
+    }
+  ],
+  "sides": [
+    {
+      "members": [
+        "v5_E_vtuadk",
+        "v5_E_ds1",
+        "v5_E_ds2",
+        "v5_E_ds3",
+        "v5_E_ds4"
+      ],
+      "weight": 1.0
+    }
+  ],
+  "k": 0.46,
+  "w_grid": [
+    0.0,
+    0.05,
+    0.1,
+    0.15,
+    0.2,
+    0.25,
+    0.3,
+    0.35,
+    0.4,
+    0.45,
+    0.5,
+    0.55,
+    0.6,
+    0.65,
+    0.7,
+    0.75,
+    0.8,
+    0.85,
+    0.9,
+    0.95,
+    1.0
+  ],
+  "sources": {
+    "v5_E_vtuadk": {
+      "archive": "data/processed/logo2_v5_P_E.npz",
+      "sha256": "4101817dc62f2deb857051373bbf4d16c7d498e24deed43ab8e14c8e50fd72e3"
+    },
+    "v5_E_ds1": {
+      "archive": "data/processed/logo2_v5_P_E_ds1.npz",
+      "sha256": "a023fe51d16fbd927c73e3e1cd6d3765d4d4b64f919b1f378bbb8df7d8264b7a"
+    },
+    "v5_E_ds2": {
+      "archive": "data/processed/logo2_v5_P_E_ds2.npz",
+      "sha256": "ec3d79c7f0db99355c85e64ed00f1a63e19eef8e6ee5427417049e25256a917a"
+    },
+    "v5_E_ds3": {
+      "archive": "data/processed/logo2_v5_P_E_ds3.npz",
+      "sha256": "51eb97c2f52dc3a567abc61b2fb81bc2c873e4fa856c2c98bcbb1fcbda0a8e88"
+    },
+    "v5_E_ds4": {
+      "archive": "data/processed/logo2_v5_P_E_ds4.npz",
+      "sha256": "8281b47ab0f522d97daf54e710a2248a7d6d6358f6093ed6b5beb660ae244ff0"
+    }
+  },
+  "selection": {
+    "w": 1.0,
+    "k": 0.46,
+    "max_regret": -0.017918194893185385,
+    "mean_regret": -0.022421425368789365,
+    "regret_fold": "vtuad+tile_full",
+    "per_w": [
+      {
+        "w": 1.0,
+        "k": 0.46,
+        "max_regret": -0.017918194893185385,
+        "mean_regret": -0.022421425368789365,
+        "regret_fold": "vtuad+tile_full"
+      }
+    ],
+    "folds": {
+      "vtuad+place": {
+        "score": 0.8653272364115425,
+        "constant": 0.8395005798836103,
+        "raw_share_on_zero": 0.12150378627066014,
+        "used_for_choice": true
+      },
+      "vtuad+minute_summary": {
+        "score": 0.8662356355145524,
+        "constant": 0.8394966477864014,
+        "raw_share_on_zero": 0.11686067754388142,
+        "used_for_choice": true
+      },
+      "vtuad+spectrum_envelope": {
+        "score": 0.8582864596924513,
+        "constant": 0.8394980978982086,
+        "raw_share_on_zero": 0.11824490565455437,
+        "used_for_choice": true
+      },
+      "vtuad+tile_full": {
+        "score": 0.8574177938827883,
+        "constant": 0.8394995989896029,
+        "raw_share_on_zero": 0.11761455049884549,
+        "used_for_choice": true
+      },
+      "vtuad_ambient": {
+        "score": 0.8641825740821214,
+        "constant": 0.839499007640411,
+        "raw_share_on_zero": 0.12090642166565987,
+        "used_for_choice": true
+      },
+      "parametric": {
+        "score": 0.8305060692845542,
+        "constant": 0.839495957647421,
+        "raw_share_on_zero": 0.11846186042442161,
+        "used_for_choice": false
+      },
+      "selfblend": {
+        "score": 0.8361395355444347,
+        "constant": 0.8395026105847421,
+        "raw_share_on_zero": 0.12063475493516881,
+        "used_for_choice": false
+      },
+      "vtuad+two_spectrum": {
+        "score": 0.860072010514054,
+        "constant": 0.8394992256865399,
+        "raw_share_on_zero": 0.12353665454638403,
+        "used_for_choice": true
+      },
+      "selfblend_recorded": {
+        "score": 0.8371713722679116,
+        "constant": 0.8394990494569188,
+        "raw_share_on_zero": 0.11940797903776998,
+        "used_for_choice": false
+      },
+      "all": {
+        "score": 0.8549792551449323,
+        "constant": 0.8394990494569188,
+        "raw_share_on_zero": 0.11940797903776999,
+        "used_for_choice": false
+      }
+    },
+    "folds_used": [
+      "vtuad+minute_summary",
+      "vtuad+place",
+      "vtuad+spectrum_envelope",
+      "vtuad+tile_full",
+      "vtuad+two_spectrum",
+      "vtuad_ambient"
+    ]
+  },
+  "centres": "pooled"
+}

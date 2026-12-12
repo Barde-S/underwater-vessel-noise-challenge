@@ -1,0 +1,1798 @@
+{
+  "overall": {
+    "windows": 108141,
+    "recorder_days": 1491,
+    "stations": 10,
+    "recorders": 12,
+    "rows": 1715779,
+    "rows_dropped": 17555,
+    "share_raw_mean": 0.02759027424938393,
+    "share_submitted_mean": 0.052204648284849706,
+    "score_mean": 0.08948917572541565,
+    "rho_share_excess": -0.06435962980045795,
+    "rho_share_floor": -0.08114995300230908,
+    "rho_blend_vs_v3": 0.808756879075275,
+    "rho_cnn_vs_gbm": 0.5317614588883971,
+    "share_raw_median": 0.011061353467542605,
+    "share_raw_complete_windows": 0.02916156075864608,
+    "share_raw_partial_windows": 0.020715788384367134,
+    "partial_window_rate": 0.18604414606855865
+  },
+  "stations": [
+    {
+      "site_id": 1,
+      "name": "Richards Bay",
+      "lat": -28.808731,
+      "lon": 32.089663,
+      "windows": 66744,
+      "recorder_days": 748,
+      "recorders": 3,
+      "first": "2017-05-09",
+      "last": "2024-05-25",
+      "share_raw": 0.03302947768729222,
+      "share_raw_ci90": [
+        0.03167834326027498,
+        0.03440574252510293
+      ],
+      "share_submitted": 0.05481546593504568,
+      "score": 0.11057021890649901,
+      "score_ci90": [
+        0.10679092564991276,
+        0.11464090066032558
+      ],
+      "share_raw_p90": 0.08925188433791047,
+      "share_raw_nonspike": 0.03767010808566216,
+      "windows_nonspike": 55308,
+      "excess_db_median": 4.549481314986792,
+      "floor_share": 0.5752546867863492,
+      "missing_minutes_mean": 0.24763274601462304,
+      "spike_rate": 0.17134124415677815,
+      "rho_share_excess": -0.12486935392251614,
+      "rho_share_ship_anom": -0.21153992419109383,
+      "rho_share_high_anom": 0.06271241442001659,
+      "rho_blend_vs_v3": 0.82632199376445,
+      "v3_share_raw": 0.04597285831597214
+    },
+    {
+      "site_id": 2,
+      "name": "Durban",
+      "lat": -29.90829,
+      "lon": 31.05867,
+      "windows": 2976,
+      "recorder_days": 31,
+      "recorders": 1,
+      "first": "2025-10-28",
+      "last": "2025-12-06",
+      "share_raw": 0.01982548247864861,
+      "share_raw_ci90": [
+        0.01677235313755265,
+        0.02299768201736954
+      ],
+      "share_submitted": 0.04847754823489674,
+      "score": 0.05550367282172507,
+      "score_ci90": [
+        0.046542356006478165,
+        0.0641670008106845
+      ],
+      "share_raw_p90": 0.05463399449437778,
+      "share_raw_nonspike": 0.019791816536485294,
+      "windows_nonspike": 2961,
+      "excess_db_median": 2.866814111995467,
+      "floor_share": 0.41494969738482257,
+      "missing_minutes_mean": 0.0,
+      "spike_rate": 0.005040322580645161,
+      "rho_share_excess": 0.2401685052102261,
+      "rho_share_ship_anom": -0.3554237119989131,
+      "rho_share_high_anom": 0.012301084769079432,
+      "rho_blend_vs_v3": 0.7990274164100267,
+      "v3_share_raw": 0.028734352138781304
+    },
+    {
+      "site_id": 3,
+      "name": "Cape Recife",
+      "lat": -34.049,
+      "lon": 25.709,
+      "windows": 456,
+      "recorder_days": 19,
+      "recorders": 1,
+      "first": "2024-03-05",
+      "last": "2024-03-23",
+      "share_raw": 0.0037609903070991157,
+      "share_raw_ci90": [
+        0.002729423930422172,
+        0.004868390234826968
+      ],
+      "share_submitted": 0.040766591992553,
+      "score": 0.018504333560185115,
+      "score_ci90": [
+        0.016233256069152154,
+        0.021045419704934048
+      ],
+      "share_raw_p90": 0.00866101646309266,
+      "share_raw_nonspike": 0.01172693913782618,
+      "windows_nonspike": 51,
+      "excess_db_median": 28.692468069316206,
+      "floor_share": 0.9612925771386905,
+      "missing_minutes_mean": 2.0,
+      "spike_rate": 0.8881578947368421,
+      "rho_share_excess": -0.609233781305646,
+      "rho_share_ship_anom": 0.0354828748356331,
+      "rho_share_high_anom": 0.277714442645918,
+      "rho_blend_vs_v3": 0.6245616607110817,
+      "v3_share_raw": 0.004811316872582618
+    },
+    {
+      "site_id": 4,
+      "name": "Bird Island",
+      "lat": -33.89823,
+      "lon": 26.29143,
+      "windows": 3168,
+      "recorder_days": 66,
+      "recorders": 2,
+      "first": "2022-03-21",
+      "last": "2024-06-29",
+      "share_raw": 0.008421554992765434,
+      "share_raw_ci90": [
+        0.007136683595879949,
+        0.009748978139152237
+      ],
+      "share_submitted": 0.04300366304167283,
+      "score": 0.014224962788970749,
+      "score_ci90": [
+        0.012717687701444888,
+        0.015788474670454362
+      ],
+      "share_raw_p90": 0.02442898189713291,
+      "share_raw_nonspike": 0.00836730918547339,
+      "windows_nonspike": 3089,
+      "excess_db_median": 6.829591047090446,
+      "floor_share": 0.6471027044410733,
+      "missing_minutes_mean": 0.0,
+      "spike_rate": 0.024936868686868688,
+      "rho_share_excess": -0.19810393765209736,
+      "rho_share_ship_anom": -0.06756416497671999,
+      "rho_share_high_anom": -0.19135320220474467,
+      "rho_blend_vs_v3": 0.7325497571205619,
+      "v3_share_raw": 0.011001992842399888
+    },
+    {
+      "site_id": 5,
+      "name": "St Croix",
+      "lat": -33.82657,
+      "lon": 25.75107,
+      "windows": 16706,
+      "recorder_days": 291,
+      "recorders": 3,
+      "first": "2022-04-05",
+      "last": "2025-09-20",
+      "share_raw": 0.023375553910585333,
+      "share_raw_ci90": [
+        0.022152351593243018,
+        0.024566330798731155
+      ],
+      "share_submitted": 0.050181582522226376,
+      "score": 0.06604573836571434,
+      "score_ci90": [
+        0.06206134627203803,
+        0.07011495040871185
+      ],
+      "share_raw_p90": 0.06025254844809866,
+      "share_raw_nonspike": 0.023574663048222113,
+      "windows_nonspike": 16512,
+      "excess_db_median": 1.9995589340539368,
+      "floor_share": 0.3381253944339205,
+      "missing_minutes_mean": 0.003830958936908895,
+      "spike_rate": 0.011612594277505089,
+      "rho_share_excess": 0.21067876315751335,
+      "rho_share_ship_anom": -0.0006690804485296881,
+      "rho_share_high_anom": 0.1310585241853372,
+      "rho_blend_vs_v3": 0.7799545764777341,
+      "v3_share_raw": 0.0318806202922292
+    },
+    {
+      "site_id": 6,
+      "name": "Riy Banks",
+      "lat": -33.989,
+      "lon": 25.888,
+      "windows": 317,
+      "recorder_days": 14,
+      "recorders": 1,
+      "first": "2024-03-05",
+      "last": "2024-04-05",
+      "share_raw": 0.003182162899357908,
+      "share_raw_ci90": [
+        0.0022102570376672038,
+        0.004212964645926128
+      ],
+      "share_submitted": 0.04048875483683722,
+      "score": 0.015368318002480978,
+      "score_ci90": [
+        0.012307501925139502,
+        0.0189710920202701
+      ],
+      "share_raw_p90": 0.006413845898733372,
+      "share_raw_nonspike": 0.05566701110188569,
+      "windows_nonspike": 5,
+      "excess_db_median": 30.105293438030458,
+      "floor_share": 0.983747070146142,
+      "missing_minutes_mean": 2.0,
+      "spike_rate": 0.9842271293375394,
+      "rho_share_excess": -0.3173598015187462,
+      "rho_share_ship_anom": -0.10342211396398195,
+      "rho_share_high_anom": -0.27628290660818106,
+      "rho_blend_vs_v3": 0.682405012367168,
+      "v3_share_raw": 0.004273299405818963
+    },
+    {
+      "site_id": 7,
+      "name": "St Francis",
+      "lat": -34.1245,
+      "lon": 24.9494,
+      "windows": 3372,
+      "recorder_days": 142,
+      "recorders": 1,
+      "first": "2015-04-21",
+      "last": "2016-02-04",
+      "share_raw": 0.015889084474374995,
+      "share_raw_ci90": [
+        0.014010045079787951,
+        0.017899201891642288
+      ],
+      "share_submitted": 0.04658807719284541,
+      "score": 0.04503009777238391,
+      "score_ci90": [
+        0.03955633820727509,
+        0.05177919040191261
+      ],
+      "share_raw_p90": 0.05000553590031281,
+      "share_raw_nonspike": 0.016082260845768304,
+      "windows_nonspike": 3195,
+      "excess_db_median": 6.8027708991046865,
+      "floor_share": 0.7232740560228241,
+      "missing_minutes_mean": 0.0008896797153024911,
+      "spike_rate": 0.05249110320284697,
+      "rho_share_excess": -0.17973473960568856,
+      "rho_share_ship_anom": -0.35801318955279937,
+      "rho_share_high_anom": -0.008010399284125688,
+      "rho_blend_vs_v3": 0.7373812060346271,
+      "v3_share_raw": 0.023445696169813214
+    },
+    {
+      "site_id": 9,
+      "name": "Fish Hoek",
+      "lat": -34.14036,
+      "lon": 18.44275,
+      "windows": 5172,
+      "recorder_days": 73,
+      "recorders": 2,
+      "first": "2016-09-13",
+      "last": "2021-09-28",
+      "share_raw": 0.019938429722564946,
+      "share_raw_ci90": [
+        0.01789503356886884,
+        0.02188831146509836
+      ],
+      "share_submitted": 0.04853176291197659,
+      "score": 0.06409151480130891,
+      "score_ci90": [
+        0.057195367874513466,
+        0.07100971286326134
+      ],
+      "share_raw_p90": 0.054623492276049505,
+      "share_raw_nonspike": 0.019986267892378628,
+      "windows_nonspike": 5147,
+      "excess_db_median": 5.6356272471211355,
+      "floor_share": 0.5645721517471056,
+      "missing_minutes_mean": 4.807037896365043,
+      "spike_rate": 0.004833720030935808,
+      "rho_share_excess": -0.11618053757004798,
+      "rho_share_ship_anom": -0.08155980853045149,
+      "rho_share_high_anom": 0.31125376236138064,
+      "rho_blend_vs_v3": 0.7546795918773664,
+      "v3_share_raw": 0.024432827970531347
+    },
+    {
+      "site_id": 10,
+      "name": "Sea Point",
+      "lat": -33.9195,
+      "lon": 18.3521,
+      "windows": 244,
+      "recorder_days": 3,
+      "recorders": 1,
+      "first": "2018-10-11",
+      "last": "2018-10-13",
+      "share_raw": 0.008227604218920851,
+      "share_raw_ci90": [
+        0.0074755584142845895,
+        0.00915340081806362
+      ],
+      "share_submitted": 0.04291056667022743,
+      "score": 0.0452273197119891,
+      "score_ci90": [
+        0.04184107355710821,
+        0.04978572799740571
+      ],
+      "share_raw_p90": 0.018480729976225213,
+      "share_raw_nonspike": 0.008203705995509833,
+      "windows_nonspike": 240,
+      "excess_db_median": 3.25101252756334,
+      "floor_share": 0.4279341410333831,
+      "missing_minutes_mean": 0.004098360655737705,
+      "spike_rate": 0.01639344262295082,
+      "rho_share_excess": 0.0430665526684262,
+      "rho_share_ship_anom": -0.01218872491315895,
+      "rho_share_high_anom": 0.107721728642884,
+      "rho_blend_vs_v3": 0.5212885715658132,
+      "v3_share_raw": 0.013459562162331006
+    },
+    {
+      "site_id": 13,
+      "name": "Saldanha Bay",
+      "lat": -33.0472,
+      "lon": 17.9546,
+      "windows": 8986,
+      "recorder_days": 104,
+      "recorders": 2,
+      "first": "2022-03-22",
+      "last": "2023-05-29",
+      "share_raw": 0.015746429903958324,
+      "share_raw_ci90": [
+        0.014767554712342777,
+        0.016752036653654774
+      ],
+      "share_submitted": 0.04651960299904541,
+      "score": 0.05300228585527068,
+      "score_ci90": [
+        0.04889570949556085,
+        0.05727789020001119
+      ],
+      "share_raw_p90": 0.041259409539717504,
+      "share_raw_nonspike": 0.01583888270414073,
+      "windows_nonspike": 8847,
+      "excess_db_median": 3.820130560331151,
+      "floor_share": 0.47925930379383963,
+      "missing_minutes_mean": 0.016024927665257066,
+      "spike_rate": 0.015468506565768973,
+      "rho_share_excess": 0.0753579795307063,
+      "rho_share_ship_anom": -0.09223104614562605,
+      "rho_share_high_anom": -0.03053399085207529,
+      "rho_blend_vs_v3": 0.7477750132402747,
+      "v3_share_raw": 0.02290437012797584
+    }
+  ],
+  "deployments": [
+    {
+      "site_id": 1,
+      "recorder": "201383949_Richards_Bay_201383949.1.24000",
+      "windows": 32819,
+      "recorder_days": 374,
+      "first": "2017-05-09",
+      "last": "2019-10-05",
+      "share_raw": 0.035054448639192166,
+      "share_raw_ci90": [
+        0.03270071227568527,
+        0.03740626899502178
+      ],
+      "spike_rate": 0.17048051433620767
+    },
+    {
+      "site_id": 1,
+      "recorder": "5708_Richards_Bay_5708.1.24000",
+      "windows": 10721,
+      "recorder_days": 123,
+      "first": "2020-10-02",
+      "last": "2021-11-28",
+      "share_raw": 0.03280516314185172,
+      "share_raw_ci90": [
+        0.030231545609704636,
+        0.03515549509023498
+      ],
+      "spike_rate": 0.12657401361813264
+    },
+    {
+      "site_id": 1,
+      "recorder": "7005_Richards_Bay_7005.1.24000",
+      "windows": 23204,
+      "recorder_days": 251,
+      "first": "2022-10-04",
+      "last": "2024-05-25",
+      "share_raw": 0.03026906373156316,
+      "share_raw_ci90": [
+        0.029016268264250772,
+        0.03160207128159533
+      ],
+      "spike_rate": 0.19324254438889846
+    },
+    {
+      "site_id": 2,
+      "recorder": "8230_ST600_8230.1.48000",
+      "windows": 2976,
+      "recorder_days": 31,
+      "first": "2025-10-28",
+      "last": "2025-12-06",
+      "share_raw": 0.01982548247864861,
+      "share_raw_ci90": [
+        0.01677235313755265,
+        0.02299768201736954
+      ],
+      "spike_rate": 0.005040322580645161
+    },
+    {
+      "site_id": 3,
+      "recorder": "8210_ST600_8210.1.48000",
+      "windows": 456,
+      "recorder_days": 19,
+      "first": "2024-03-05",
+      "last": "2024-03-23",
+      "share_raw": 0.0037609903070991157,
+      "share_raw_ci90": [
+        0.002729423930422172,
+        0.004868390234826968
+      ],
+      "spike_rate": 0.8881578947368421
+    },
+    {
+      "site_id": 4,
+      "recorder": "URN.BirdIsland.2022_6509.1.24000",
+      "windows": 3096,
+      "recorder_days": 65,
+      "first": "2022-03-21",
+      "last": "2022-09-06",
+      "share_raw": 0.008396014354479476,
+      "share_raw_ci90": [
+        0.007167147960561613,
+        0.009891017185770285
+      ],
+      "spike_rate": 0.025193798449612403
+    },
+    {
+      "site_id": 4,
+      "recorder": "URN_8321_8321.1.12000",
+      "windows": 72,
+      "recorder_days": 1,
+      "first": "2024-06-29",
+      "last": "2024-06-29",
+      "share_raw": 0.009519802439061665,
+      "share_raw_ci90": [
+        0.009519802439061663,
+        0.009519802439061663
+      ],
+      "spike_rate": 0.013888888888888888
+    },
+    {
+      "site_id": 5,
+      "recorder": "URN.BirdIsland.2022_6509.1.24000",
+      "windows": 3009,
+      "recorder_days": 62,
+      "first": "2023-05-03",
+      "last": "2024-07-28",
+      "share_raw": 0.023566217921435734,
+      "share_raw_ci90": [
+        0.021132096318194703,
+        0.02614195895444698
+      ],
+      "spike_rate": 0.014622798271851114
+    },
+    {
+      "site_id": 5,
+      "recorder": "URN.StCroix.2022_6509.1.24000",
+      "windows": 4671,
+      "recorder_days": 97,
+      "first": "2022-04-05",
+      "last": "2024-09-13",
+      "share_raw": 0.027077889563610597,
+      "share_raw_ci90": [
+        0.02448756629191155,
+        0.029612556277817594
+      ],
+      "spike_rate": 0.01648469278527082
+    },
+    {
+      "site_id": 5,
+      "recorder": "URN_8321_8321.1.12000",
+      "windows": 9026,
+      "recorder_days": 132,
+      "first": "2024-04-19",
+      "last": "2025-09-20",
+      "share_raw": 0.021396015040218628,
+      "share_raw_ci90": [
+        0.019997917736728578,
+        0.02300211848840424
+      ],
+      "spike_rate": 0.008087746510081985
+    },
+    {
+      "site_id": 6,
+      "recorder": "8230_ST600_8230.1.48000",
+      "windows": 317,
+      "recorder_days": 14,
+      "first": "2024-03-05",
+      "last": "2024-04-05",
+      "share_raw": 0.003182162899357908,
+      "share_raw_ci90": [
+        0.0022102570376672038,
+        0.004212964645926128
+      ],
+      "spike_rate": 0.9842271293375394
+    },
+    {
+      "site_id": 7,
+      "recorder": "SM2M_Cape_StFrancis_SM2M.1.48000",
+      "windows": 3372,
+      "recorder_days": 142,
+      "first": "2015-04-21",
+      "last": "2016-02-04",
+      "share_raw": 0.015889084474374995,
+      "share_raw_ci90": [
+        0.014010045079787951,
+        0.017899201891642288
+      ],
+      "spike_rate": 0.05249110320284697
+    },
+    {
+      "site_id": 9,
+      "recorder": "ST300_201650217_ST201650217.1.96000",
+      "windows": 4872,
+      "recorder_days": 69,
+      "first": "2016-09-13",
+      "last": "2017-11-23",
+      "share_raw": 0.0193386921900342,
+      "share_raw_ci90": [
+        0.017455259909356917,
+        0.02127865240625118
+      ],
+      "spike_rate": 0.0028735632183908046
+    },
+    {
+      "site_id": 9,
+      "recorder": "ST300_5344_ST5344.1.96000",
+      "windows": 300,
+      "recorder_days": 4,
+      "first": "2021-09-09",
+      "last": "2021-09-28",
+      "share_raw": 0.02967816725086421,
+      "share_raw_ci90": [
+        0.021194728066581146,
+        0.034589632041764934
+      ],
+      "spike_rate": 0.03666666666666667
+    },
+    {
+      "site_id": 10,
+      "recorder": "ST300_201650217_ST201650217.1.96000",
+      "windows": 244,
+      "recorder_days": 3,
+      "first": "2018-10-11",
+      "last": "2018-10-13",
+      "share_raw": 0.008227604218920851,
+      "share_raw_ci90": [
+        0.0074755584142845895,
+        0.00915340081806362
+      ],
+      "spike_rate": 0.01639344262295082
+    },
+    {
+      "site_id": 13,
+      "recorder": "ST300_5344_ST5344.1.96000",
+      "windows": 4064,
+      "recorder_days": 50,
+      "first": "2022-03-22",
+      "last": "2022-05-28",
+      "share_raw": 0.01526609730919745,
+      "share_raw_ci90": [
+        0.013790308442260658,
+        0.01694497037058111
+      ],
+      "spike_rate": 0.015748031496062992
+    },
+    {
+      "site_id": 13,
+      "recorder": "ST500_5350_ST500_5350.1.48000",
+      "windows": 4922,
+      "recorder_days": 54,
+      "first": "2023-03-07",
+      "last": "2023-05-29",
+      "share_raw": 0.016143031217470752,
+      "share_raw_ci90": [
+        0.014883917027667627,
+        0.017560737073640587
+      ],
+      "spike_rate": 0.015237708248679399
+    }
+  ],
+  "validation": {
+    "gbm_v5_PE": {
+      "all_folds": {
+        "score": 0.8257211156536652,
+        "constant_score": 0.8395020964403824,
+        "detector_auc": 0.9398327022522044
+      },
+      "raw_below_constant_every_fold": true,
+      "detector_auc_range": [
+        0.8259649037462479,
+        0.9725718975105212
+      ]
+    },
+    "blend": {
+      "vtuad_folds": [
+        "vtuad+place",
+        "vtuad+minute_summary",
+        "vtuad+spectrum_envelope",
+        "vtuad+tile_full",
+        "vtuad_ambient",
+        "vtuad+two_spectrum"
+      ],
+      "worst_vtuad_fold": 0.8577586201906309,
+      "constant": 0.839500934993377,
+      "beats_constant_every_vtuad_fold": true,
+      "all": 0.8544547063993861
+    }
+  },
+  "importance": {
+    "importance_v3_PD": {
+      "model": "v3_PD_vtuadk",
+      "share": {
+        "family_gain_share": {
+          "per-band share of window energy": 0.3541712677781954,
+          "per-band time variation (rise, range, std)": 0.3058657552407288,
+          "per-band level relative to the window median": 0.10819772310743797,
+          "band-group rise, share and correlation": 0.10532443345491709,
+          "minute energy concentration and timing": 0.05554915845742606,
+          "floor excess (energy above each band's floor)": 0.05199546868982857,
+          "spectral slope": 0.014779429069128547,
+          "missing data": 0.00411676420233755
+        },
+        "per_band_gain_share_by_region": {
+          "bands <= 1 kHz": 0.30736868326823097,
+          "bands > 1 kHz": 0.4608660628581312
+        },
+        "top10": [
+          {
+            "feature": "b16_energy_share",
+            "gain_share": 0.130737601584771
+          },
+          {
+            "feature": "b23_std",
+            "gain_share": 0.045877495565393576
+          },
+          {
+            "feature": "b15_energy_share",
+            "gain_share": 0.042036618455492544
+          },
+          {
+            "feature": "b22_std",
+            "gain_share": 0.04044703800543989
+          },
+          {
+            "feature": "b20_energy_share",
+            "gain_share": 0.030506700371352776
+          },
+          {
+            "feature": "low_energy_share",
+            "gain_share": 0.026202954090665656
+          },
+          {
+            "feature": "b24_std",
+            "gain_share": 0.021067100171268147
+          },
+          {
+            "feature": "high_energy_share",
+            "gain_share": 0.017668171975113032
+          },
+          {
+            "feature": "corr_low_high",
+            "gain_share": 0.017092932863336893
+          },
+          {
+            "feature": "b24_range",
+            "gain_share": 0.016846883483557798
+          }
+        ]
+      },
+      "detector": {
+        "family_gain_share": {
+          "per-band time variation (rise, range, std)": 0.6304105274324626,
+          "per-band share of window energy": 0.14958249681980507,
+          "per-band level relative to the window median": 0.09909889648332448,
+          "band-group rise, share and correlation": 0.06021542297058938,
+          "minute energy concentration and timing": 0.026248750728818226,
+          "floor excess (energy above each band's floor)": 0.015199713839443322,
+          "spectral slope": 0.015188753754881108,
+          "missing data": 0.004055437970675754
+        },
+        "per_band_gain_share_by_region": {
+          "bands <= 1 kHz": 0.19137131857275008,
+          "bands > 1 kHz": 0.6877206021628421
+        },
+        "top10": [
+          {
+            "feature": "b24_range",
+            "gain_share": 0.11436927933754054
+          },
+          {
+            "feature": "b23_std",
+            "gain_share": 0.07620953249611936
+          },
+          {
+            "feature": "b23_rise",
+            "gain_share": 0.07351762143644487
+          },
+          {
+            "feature": "b24_rise",
+            "gain_share": 0.056384381003874405
+          },
+          {
+            "feature": "b22_std",
+            "gain_share": 0.040515361868197736
+          },
+          {
+            "feature": "b24_energy_share",
+            "gain_share": 0.034768267111509765
+          },
+          {
+            "feature": "b22_rise",
+            "gain_share": 0.03449074819245982
+          },
+          {
+            "feature": "b23_energy_share",
+            "gain_share": 0.028419156980233496
+          },
+          {
+            "feature": "mid_energy_share",
+            "gain_share": 0.024924536090451106
+          },
+          {
+            "feature": "b24_std",
+            "gain_share": 0.022537073133277043
+          }
+        ]
+      }
+    },
+    "importance_v5_E": {
+      "model": "v5_E_vtuadk",
+      "share": {
+        "family_gain_share": {
+          "per-band share of window energy": 0.3962255349627091,
+          "per-band time variation (rise, range, std)": 0.2802975214475619,
+          "per-band level relative to the window median": 0.12347470934495076,
+          "band-group rise, share and correlation": 0.08363719968839944,
+          "floor excess (energy above each band's floor)": 0.05159040008152089,
+          "minute energy concentration and timing": 0.04813867603055566,
+          "spectral slope": 0.010325624510947711,
+          "missing data": 0.0063103339333544
+        },
+        "per_band_gain_share_by_region": {
+          "bands <= 1 kHz": 0.33740506989308544,
+          "bands > 1 kHz": 0.4625926958621363
+        },
+        "top10": [
+          {
+            "feature": "b16_energy_share",
+            "gain_share": 0.13845851365551703
+          },
+          {
+            "feature": "b20_energy_share",
+            "gain_share": 0.0606944360990554
+          },
+          {
+            "feature": "b15_energy_share",
+            "gain_share": 0.04546655074127506
+          },
+          {
+            "feature": "b14_energy_share",
+            "gain_share": 0.0229420057999421
+          },
+          {
+            "feature": "low_energy_share",
+            "gain_share": 0.021767855860137943
+          },
+          {
+            "feature": "b19_energy_share",
+            "gain_share": 0.021062195108855035
+          },
+          {
+            "feature": "b00_rise",
+            "gain_share": 0.019752799260919957
+          },
+          {
+            "feature": "b22_rise",
+            "gain_share": 0.019329287445092654
+          },
+          {
+            "feature": "mid_energy_share",
+            "gain_share": 0.018089607162229633
+          },
+          {
+            "feature": "floor_excess_q10_mid",
+            "gain_share": 0.016102552771528753
+          }
+        ]
+      },
+      "detector": {
+        "family_gain_share": {
+          "per-band time variation (rise, range, std)": 0.5809546626991517,
+          "per-band share of window energy": 0.18832041003365776,
+          "per-band level relative to the window median": 0.11347372479129274,
+          "band-group rise, share and correlation": 0.053344994571265854,
+          "minute energy concentration and timing": 0.02557585668882394,
+          "floor excess (energy above each band's floor)": 0.020798725903492098,
+          "spectral slope": 0.012008746127922182,
+          "missing data": 0.005522879184393698
+        },
+        "per_band_gain_share_by_region": {
+          "bands <= 1 kHz": 0.2221331244354346,
+          "bands > 1 kHz": 0.6606156730886674
+        },
+        "top10": [
+          {
+            "feature": "b24_rise",
+            "gain_share": 0.07871977272075975
+          },
+          {
+            "feature": "b16_energy_share",
+            "gain_share": 0.07461942538105507
+          },
+          {
+            "feature": "b23_range",
+            "gain_share": 0.06375507068712197
+          },
+          {
+            "feature": "b21_rise",
+            "gain_share": 0.04983535396910212
+          },
+          {
+            "feature": "b23_rise",
+            "gain_share": 0.0493081035387238
+          },
+          {
+            "feature": "b22_rise",
+            "gain_share": 0.048319274742754305
+          },
+          {
+            "feature": "b24_range",
+            "gain_share": 0.03844812616319505
+          },
+          {
+            "feature": "b20_rise",
+            "gain_share": 0.03390720681706792
+          },
+          {
+            "feature": "b24_std",
+            "gain_share": 0.026476941895996076
+          },
+          {
+            "feature": "b15_energy_share",
+            "gain_share": 0.026189268450555428
+          }
+        ]
+      }
+    }
+  },
+  "holdout": {
+    "settings": {
+      "simulator": "v5",
+      "prior": "P_E",
+      "prior_config": {
+        "p0": 0.7,
+        "family": "beta",
+        "a": 1,
+        "b": 3,
+        "log_snr_min_db": -25.0,
+        "log_snr_max_db": 15.0
+      },
+      "k": 0.46,
+      "k_source": "v5_E_vtuadk",
+      "n_train_per_generator": 8000,
+      "n_val_per_station": 3000,
+      "seed": 0,
+      "training_generators": [
+        "vtuad+place",
+        "vtuad+minute_summary",
+        "vtuad+spectrum_envelope",
+        "vtuad+tile_full",
+        "vtuad_ambient",
+        "parametric",
+        "selfblend",
+        "vtuad+two_spectrum"
+      ],
+      "validation_generators": [
+        "vtuad+place",
+        "vtuad+minute_summary",
+        "vtuad+spectrum_envelope",
+        "vtuad+tile_full",
+        "vtuad+two_spectrum"
+      ],
+      "groups": [
+        [
+          1
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          7
+        ],
+        [
+          9,
+          10,
+          13
+        ]
+      ],
+      "windows_per_station": {
+        "1": 66744,
+        "2": 2976,
+        "3": 456,
+        "4": 3168,
+        "5": 16706,
+        "6": 317,
+        "7": 3372,
+        "9": 5172,
+        "10": 244,
+        "13": 8986
+      },
+      "rounds": 300,
+      "seconds": 6121.434176465
+    },
+    "stations": [
+      {
+        "site_id": 1,
+        "name": "Richards Bay",
+        "group": [
+          1
+        ],
+        "centre": 0.07518229467639642,
+        "n": 3000,
+        "positive_rate": 0.30333333333333334,
+        "background_windows_used": 2932,
+        "score_raw": 0.89151431077564,
+        "score_shrunk": 0.8826120027429093,
+        "score_constant": 0.8440228905160017,
+        "score_floor_baseline": 0.434712847860531,
+        "gain_shrunk_vs_constant": 0.03858911222690764,
+        "gain_ci90": [
+          0.03563954626293575,
+          0.041376172824185625
+        ],
+        "auc_detector": 0.9575371996424628,
+        "auc_detector_ci90": [
+          0.9510894449094571,
+          0.9625145998818758
+        ],
+        "auc_excess_db": 0.49685998212314,
+        "auc_level_db": 0.530528944739471,
+        "auc_floor_share": 0.49830380146169617,
+        "raw_share_on_zero": 0.06552980059726987
+      },
+      {
+        "site_id": 2,
+        "name": "Durban",
+        "group": [
+          2,
+          6
+        ],
+        "centre": 0.07469017611710063,
+        "n": 3000,
+        "positive_rate": 0.29633333333333334,
+        "background_windows_used": 1903,
+        "score_raw": 0.907621835097244,
+        "score_shrunk": 0.887849560566067,
+        "score_constant": 0.8482948180935331,
+        "score_floor_baseline": 0.5680029546062569,
+        "gain_shrunk_vs_constant": 0.03955474247253388,
+        "gain_ci90": [
+          0.0368101911727417,
+          0.04204579968517731
+        ],
+        "auc_detector": 0.9850171499761013,
+        "auc_detector_ci90": [
+          0.9815325161933122,
+          0.988083786143855
+        ],
+        "auc_excess_db": 0.5408135861274092,
+        "auc_level_db": 0.5495180582294574,
+        "auc_floor_share": 0.5376396283008442,
+        "raw_share_on_zero": 0.043720054292764716
+      },
+      {
+        "site_id": 3,
+        "name": "Cape Recife",
+        "group": [
+          3
+        ],
+        "centre": 0.07503343207378319,
+        "n": 3000,
+        "positive_rate": 0.31066666666666665,
+        "background_windows_used": 455,
+        "score_raw": 0.9251024302601878,
+        "score_shrunk": 0.8883904782037872,
+        "score_constant": 0.8369117869362656,
+        "score_floor_baseline": 0.1428176889465943,
+        "gain_shrunk_vs_constant": 0.05147869126752169,
+        "gain_ci90": [
+          0.04881862017060097,
+          0.05455728407158306
+        ],
+        "auc_detector": 0.9914375814578991,
+        "auc_detector_ci90": [
+          0.9884839597898455,
+          0.9940005032982245
+        ],
+        "auc_excess_db": 0.2530201683532429,
+        "auc_level_db": 0.6613431940628087,
+        "auc_floor_share": 0.2954924207834901,
+        "raw_share_on_zero": 0.03098347553572147
+      },
+      {
+        "site_id": 4,
+        "name": "Bird Island",
+        "group": [
+          4,
+          5
+        ],
+        "centre": 0.07494142764893544,
+        "n": 3000,
+        "positive_rate": 0.29133333333333333,
+        "background_windows_used": 1907,
+        "score_raw": 0.9231893381147978,
+        "score_shrunk": 0.8868259340000592,
+        "score_constant": 0.8422092232061753,
+        "score_floor_baseline": 0.39165769010142015,
+        "gain_shrunk_vs_constant": 0.04461671079388385,
+        "gain_ci90": [
+          0.04222990656436308,
+          0.046884401758593056
+        ],
+        "auc_detector": 0.9962698937207635,
+        "auc_detector_ci90": [
+          0.9941631466395834,
+          0.998011237784742
+        ],
+        "auc_excess_db": 0.4644593148788778,
+        "auc_level_db": 0.5519480938839388,
+        "auc_floor_share": 0.4700482852597566,
+        "raw_share_on_zero": 0.021142964865993354
+      },
+      {
+        "site_id": 5,
+        "name": "St Croix",
+        "group": [
+          4,
+          5
+        ],
+        "centre": 0.07494142764893544,
+        "n": 3000,
+        "positive_rate": 0.30133333333333334,
+        "background_windows_used": 2732,
+        "score_raw": 0.9004044765594363,
+        "score_shrunk": 0.8813195829774191,
+        "score_constant": 0.8432699870243635,
+        "score_floor_baseline": 0.6345881450757713,
+        "gain_shrunk_vs_constant": 0.03804959595305557,
+        "gain_ci90": [
+          0.03549104541388862,
+          0.040168603288690395
+        ],
+        "auc_detector": 0.9821166950955886,
+        "auc_detector_ci90": [
+          0.9784654372408153,
+          0.985309182138986
+        ],
+        "auc_excess_db": 0.5832976212592043,
+        "auc_level_db": 0.5437812436668242,
+        "auc_floor_share": 0.575647145004391,
+        "raw_share_on_zero": 0.05760255339350665
+      },
+      {
+        "site_id": 6,
+        "name": "Riy Banks",
+        "group": [
+          2,
+          6
+        ],
+        "centre": 0.07469017611710063,
+        "n": 3000,
+        "positive_rate": 0.29033333333333333,
+        "background_windows_used": 317,
+        "score_raw": 0.9408308071062738,
+        "score_shrunk": 0.8969854406535323,
+        "score_constant": 0.8442145875902677,
+        "score_floor_baseline": 0.12889425285333755,
+        "gain_shrunk_vs_constant": 0.05277085306326457,
+        "gain_ci90": [
+          0.0505470997376065,
+          0.055304969490398634
+        ],
+        "auc_detector": 0.997376991186712,
+        "auc_detector_ci90": [
+          0.995609327574498,
+          0.9987677560738254
+        ],
+        "auc_excess_db": 0.23257794202740678,
+        "auc_level_db": 0.6605846009321821,
+        "auc_floor_share": 0.2932032039103539,
+        "raw_share_on_zero": 0.011823041632402631
+      },
+      {
+        "site_id": 7,
+        "name": "St Francis",
+        "group": [
+          7
+        ],
+        "centre": 0.0760000776611467,
+        "n": 3000,
+        "positive_rate": 0.2976666666666667,
+        "background_windows_used": 1983,
+        "score_raw": 0.8133062997823328,
+        "score_shrunk": 0.8579077862399829,
+        "score_constant": 0.8462244912728931,
+        "score_floor_baseline": 0.3189972578727557,
+        "gain_shrunk_vs_constant": 0.011683294967089752,
+        "gain_ci90": [
+          0.008057985772886711,
+          0.015368067012152842
+        ],
+        "auc_detector": 0.9574398993171058,
+        "auc_detector_ci90": [
+          0.9500618390137917,
+          0.9637918623046585
+        ],
+        "auc_excess_db": 0.4445829531062405,
+        "auc_level_db": 0.5470678179863315,
+        "auc_floor_share": 0.42492709472132295,
+        "raw_share_on_zero": 0.14279100072300896
+      },
+      {
+        "site_id": 9,
+        "name": "Fish Hoek",
+        "group": [
+          9,
+          10,
+          13
+        ],
+        "centre": 0.07557324165896197,
+        "n": 3000,
+        "positive_rate": 0.31433333333333335,
+        "background_windows_used": 2275,
+        "score_raw": 0.8730296538538743,
+        "score_shrunk": 0.8718786732416373,
+        "score_constant": 0.8386168830967891,
+        "score_floor_baseline": 0.443973494109945,
+        "gain_shrunk_vs_constant": 0.0332617901448482,
+        "gain_ci90": [
+          0.030583117116570902,
+          0.036056392990573706
+        ],
+        "auc_detector": 0.9836298576466774,
+        "auc_detector_ci90": [
+          0.9809948234667835,
+          0.9869553688303305
+        ],
+        "auc_excess_db": 0.4726155573576196,
+        "auc_level_db": 0.5653962802442168,
+        "auc_floor_share": 0.4756945607967208,
+        "raw_share_on_zero": 0.0848138872096984
+      },
+      {
+        "site_id": 10,
+        "name": "Sea Point",
+        "group": [
+          9,
+          10,
+          13
+        ],
+        "centre": 0.07557324165896197,
+        "n": 3000,
+        "positive_rate": 0.31233333333333335,
+        "background_windows_used": 244,
+        "score_raw": 0.8954543068043082,
+        "score_shrunk": 0.8806242898489861,
+        "score_constant": 0.8484644852164154,
+        "score_floor_baseline": 0.5803244289351228,
+        "gain_shrunk_vs_constant": 0.03215980463257073,
+        "gain_ci90": [
+          0.029792002988523962,
+          0.03466475313959088
+        ],
+        "auc_detector": 0.9272339657253297,
+        "auc_detector_ci90": [
+          0.915322063551066,
+          0.9388111701471943
+        ],
+        "auc_excess_db": 0.5289064169172661,
+        "auc_level_db": 0.5419281946331952,
+        "auc_floor_share": 0.5433627293095662,
+        "raw_share_on_zero": 0.07293132194531017
+      },
+      {
+        "site_id": 13,
+        "name": "Saldanha Bay",
+        "group": [
+          9,
+          10,
+          13
+        ],
+        "centre": 0.07557324165896197,
+        "n": 3000,
+        "positive_rate": 0.3,
+        "background_windows_used": 2544,
+        "score_raw": 0.9045311832004288,
+        "score_shrunk": 0.8843789257370293,
+        "score_constant": 0.8454119757879779,
+        "score_floor_baseline": 0.5163241584484852,
+        "gain_shrunk_vs_constant": 0.038966949949051366,
+        "gain_ci90": [
+          0.03630250783338781,
+          0.04173682264015089
+        ],
+        "auc_detector": 0.9865523809523808,
+        "auc_detector_ci90": [
+          0.9830543332582051,
+          0.9894398439559441
+        ],
+        "auc_excess_db": 0.5127298941798942,
+        "auc_level_db": 0.54334708994709,
+        "auc_floor_share": 0.5070333333333333,
+        "raw_share_on_zero": 0.038360315860840793
+      }
+    ]
+  },
+  "diel": {
+    "1": {
+      "share_range": 0.018948448521938912,
+      "share_min": 0.02384961082229552,
+      "hour_min": 3,
+      "share_max": 0.04279805934423443,
+      "hour_max": 6,
+      "mean_00_05": 0.02693923862116494,
+      "mean_06_18": 0.0359334307923661,
+      "hourly_share": [
+        0.02816,
+        0.02504,
+        0.0261,
+        0.02385,
+        0.02494,
+        0.03355,
+        0.0428,
+        0.04067,
+        0.03854,
+        0.03365,
+        0.03583,
+        0.03564,
+        0.03546,
+        0.03319,
+        0.03286,
+        0.03454,
+        0.03405,
+        0.0336,
+        0.0363,
+        0.03824,
+        0.03554,
+        0.03132,
+        0.02766,
+        0.03044
+      ],
+      "rho_share_high": 0.8521739130434782,
+      "rho_share_ship": 0.7530434782608695
+    },
+    "5": {
+      "share_range": 0.00978115866381871,
+      "share_min": 0.018589044750550832,
+      "hour_min": 4,
+      "share_max": 0.028370203414369542,
+      "hour_max": 8,
+      "mean_00_05": 0.02250192637144144,
+      "mean_06_18": 0.023844198108432763,
+      "hourly_share": [
+        0.0254,
+        0.02695,
+        0.02191,
+        0.02126,
+        0.01859,
+        0.0209,
+        0.01877,
+        0.02205,
+        0.02837,
+        0.0269,
+        0.02519,
+        0.02707,
+        0.023,
+        0.02578,
+        0.02303,
+        0.02239,
+        0.02193,
+        0.02286,
+        0.02264,
+        0.02276,
+        0.02462,
+        0.0225,
+        0.02259,
+        0.02323
+      ],
+      "rho_share_high": 0.4982608695652173,
+      "rho_share_ship": 0.09391304347826085
+    },
+    "13": {
+      "share_range": 0.006218361371025941,
+      "share_min": 0.01264931532190712,
+      "hour_min": 3,
+      "share_max": 0.01886767669293306,
+      "hour_max": 15,
+      "mean_00_05": 0.013855319914591857,
+      "mean_06_18": 0.01738204462979831,
+      "hourly_share": [
+        0.01444,
+        0.01275,
+        0.01335,
+        0.01265,
+        0.013,
+        0.01694,
+        0.01789,
+        0.01643,
+        0.01779,
+        0.01849,
+        0.01859,
+        0.0174,
+        0.0176,
+        0.01737,
+        0.01586,
+        0.01887,
+        0.01575,
+        0.01759,
+        0.01634,
+        0.01343,
+        0.01568,
+        0.01315,
+        0.01311,
+        0.01307
+      ],
+      "rho_share_high": 0.2869565217391304,
+      "rho_share_ship": 0.15130434782608695
+    },
+    "9": {
+      "share_range": 0.01580795034501212,
+      "share_min": 0.013512688915169525,
+      "hour_min": 0,
+      "share_max": 0.029320639260181646,
+      "hour_max": 9,
+      "mean_00_05": 0.017359777032239804,
+      "mean_06_18": 0.02257915720551314,
+      "hourly_share": [
+        0.01351,
+        0.0142,
+        0.01859,
+        0.02028,
+        0.01871,
+        0.01886,
+        0.01504,
+        0.01912,
+        0.02879,
+        0.02932,
+        0.02319,
+        0.02536,
+        0.02895,
+        0.02363,
+        0.02237,
+        0.02044,
+        0.01781,
+        0.0181,
+        0.0214,
+        0.01398,
+        0.01684,
+        0.01637,
+        0.01814,
+        0.01477
+      ],
+      "rho_share_high": 0.5460869565217391,
+      "rho_share_ship": 0.6643478260869564
+    }
+  },
+  "profile": {
+    "pooled_stations": [
+      1,
+      2,
+      4,
+      5,
+      7,
+      9,
+      13
+    ],
+    "per_station": {
+      "1": {
+        "n_top": 1304,
+        "high_range_top": 11.513553619384766,
+        "high_range_low": 1.6180191040039062,
+        "ship_range_top": 8.909675598144531,
+        "ship_range_low": 6.589145660400391,
+        "mid_anom_top": 0.49425978212025024,
+        "mid_anom_low": -3.571253471317319
+      },
+      "2": {
+        "n_top": 59,
+        "high_range_top": 11.511131286621094,
+        "high_range_low": 1.9738960266113281,
+        "ship_range_top": 10.184280395507812,
+        "ship_range_low": 4.552959442138672,
+        "mid_anom_top": 4.95571640790519,
+        "mid_anom_low": -0.692223173433596
+      },
+      "4": {
+        "n_top": 61,
+        "high_range_top": 1.684967041015625,
+        "high_range_low": 0.760498046875,
+        "ship_range_top": 12.548828125,
+        "ship_range_low": 17.064674377441406,
+        "mid_anom_top": 2.269581101631206,
+        "mid_anom_low": -2.152747863694009
+      },
+      "5": {
+        "n_top": 334,
+        "high_range_top": 7.255962371826172,
+        "high_range_low": 1.3976364135742188,
+        "ship_range_top": 6.202659606933594,
+        "ship_range_low": 2.633739471435547,
+        "mid_anom_top": 2.027768955497209,
+        "mid_anom_low": -0.8851522756657778
+      },
+      "7": {
+        "n_top": 63,
+        "high_range_top": 8.997955322265625,
+        "high_range_low": 11.709327697753906,
+        "ship_range_top": 11.911872863769531,
+        "ship_range_low": 17.83108901977539,
+        "mid_anom_top": -0.02143814450218564,
+        "mid_anom_low": 0.9790295892799088
+      },
+      "9": {
+        "n_top": 104,
+        "high_range_top": 8.793392181396484,
+        "high_range_low": 0.6224136352539062,
+        "ship_range_top": 10.399314880371094,
+        "ship_range_low": 10.974735260009766,
+        "mid_anom_top": 7.965140061500745,
+        "mid_anom_low": -1.1320844352678594
+      },
+      "13": {
+        "n_top": 179,
+        "high_range_top": 6.507595062255859,
+        "high_range_low": 1.7472686767578125,
+        "ship_range_top": 8.535392761230469,
+        "ship_range_low": 6.055427551269531,
+        "mid_anom_top": 1.4217545866300274,
+        "mid_anom_low": 0.7937949046735009
+      }
+    },
+    "spectrum_top": [
+      0.5676099955455466,
+      0.37111346634389586,
+      -0.015525360440325316,
+      0.2761898643510329,
+      0.2096527264996634,
+      0.30171525489847845,
+      0.20189533837261847,
+      -0.20632994300359359,
+      0.13213565099556784,
+      1.3361347090070925,
+      1.0572703957936627,
+      1.6244356165875546,
+      1.928462106021629,
+      1.656414899636174,
+      2.44153519457602,
+      2.6135840105642463,
+      2.9593719516305677,
+      2.7318358358464354,
+      2.7524108382444203,
+      2.8836473840946892,
+      2.7420561207776815,
+      2.933767523265838,
+      3.310129647420124,
+      3.912566079068696,
+      4.237196310623802
+    ],
+    "spectrum_low": [
+      1.505033971914644,
+      1.7748589149329703,
+      1.3007232772277015,
+      0.8771684917693384,
+      0.7724926952038391,
+      0.41123238587538236,
+      0.29934203161456635,
+      -0.028158480970301776,
+      -0.31506346689841713,
+      0.2693832503338358,
+      0.06650419545869266,
+      -0.6097112689106597,
+      -1.248685519746864,
+      -1.568863374041543,
+      -1.644236136240162,
+      -1.4494753491483525,
+      -1.0532887962870787,
+      -0.7212737564367755,
+      -0.4952258234416836,
+      -0.3456173316675057,
+      -0.43626586010248003,
+      -0.3423852757409853,
+      0.20310101109037074,
+      0.8590637952007903,
+      1.2880328978929099
+    ],
+    "spectrum_spike": [
+      18.002326842878244,
+      17.727195316964046,
+      16.71727157876638,
+      17.760317586417166,
+      16.791075669002012,
+      14.19937913071677,
+      13.438906020369304,
+      11.387179890156915,
+      10.51163824006583,
+      11.378715944897909,
+      10.278407332865678,
+      8.89794790063341,
+      7.610000563342418,
+      6.752448336740536,
+      7.789793719244969,
+      7.193032216349695,
+      6.614164868251923,
+      5.949852476255841,
+      5.725633302106947,
+      4.433523456152572,
+      4.218802199296859,
+      4.153527758327358,
+      3.3653112081546155,
+      3.6405800410739473,
+      4.5439786666546835
+    ],
+    "spike_rate": 0.11823452714511609,
+    "spike_share_mean": 0.010108122054733666,
+    "nonspike_share_mean": 0.029934428179023673,
+    "spike_floor_share_mean": 0.9853777981419382,
+    "top1_spike_rate": 0.019408502772643253,
+    "spike_peak_at_clock_00": 0.86594712967308,
+    "windows_with_clock_00": 0.2812346843472873,
+    "spike_rate_with_clock_00": 0.37723999605431885,
+    "spike_rate_without_clock_00": 0.01689223960477563,
+    "spikes_in_windows_with_clock_00": 0.8973095573283278,
+    "spike_single_minute": 0.9508837791334271,
+    "spike_single_minute_by_site": {
+      "1": 0.9619622245540399,
+      "2": 0.6666666666666666,
+      "3": 0.980246913580247,
+      "4": 0.7721518987341772,
+      "5": 0.9226804123711341,
+      "6": 0.9967948717948718,
+      "7": 0.536723163841808,
+      "9": 0.8,
+      "10": 0.75,
+      "13": 0.5827338129496403
+    }
+  },
+  "cases": [
+    {
+      "site_id": 1,
+      "reason": "strongest detection",
+      "window_id": "01|201383949_Richards_Bay_201383949.1.24000|2019-10-04T06:00:00",
+      "share_raw": 0.6270091641638855,
+      "score": 0.9892083478083833,
+      "excess_db": 6.849334161735371
+    },
+    {
+      "site_id": 1,
+      "reason": "loud event, low score",
+      "window_id": "01|7005_Richards_Bay_7005.1.24000|2023-07-07T11:45:00",
+      "share_raw": 0.022933777343017495,
+      "score": 0.03659628950917891,
+      "excess_db": 68.76118386160354
+    },
+    {
+      "site_id": 5,
+      "reason": "strongest detection",
+      "window_id": "05|URN_8321_8321.1.12000|2024-04-22T01:15:00",
+      "share_raw": 0.5871031428741882,
+      "score": 0.9957875906589354,
+      "excess_db": 9.942427438855546
+    },
+    {
+      "site_id": 5,
+      "reason": "loud event, low score",
+      "window_id": "05|URN.StCroix.2022_6509.1.24000|2022-04-21T06:00:00",
+      "share_raw": 0.0004545939154922962,
+      "score": 0.010419705301365071,
+      "excess_db": 51.92608842676694
+    },
+    {
+      "site_id": 13,
+      "reason": "strongest detection",
+      "window_id": "13|ST500_5350_ST500_5350.1.48000|2023-05-23T16:37:00",
+      "share_raw": 0.33947133581273636,
+      "score": 0.9902254542852794,
+      "excess_db": 8.841003395885153
+    },
+    {
+      "site_id": 13,
+      "reason": "loud event, low score",
+      "window_id": "13|ST300_5344_ST5344.1.96000|2022-04-05T11:15:00",
+      "share_raw": 0.00040290206670761113,
+      "score": 0.019731942705439005,
+      "excess_db": 38.60806291536393
+    },
+    {
+      "site_id": 9,
+      "reason": "strongest detection",
+      "window_id": "09|ST300_201650217_ST201650217.1.96000|2016-10-05T06:50:02",
+      "share_raw": 0.15480790468629385,
+      "score": 0.9615573950272505,
+      "excess_db": 6.057330572598602
+    },
+    {
+      "site_id": 9,
+      "reason": "loud event, low score",
+      "window_id": "09|ST300_201650217_ST201650217.1.96000|2016-09-20T19:10:02",
+      "share_raw": 8.0926445662044e-06,
+      "score": 0.006332079814497422,
+      "excess_db": 36.8940327492555
+    }
+  ],
+  "days": [
+    {
+      "site_id": 1,
+      "recorder": "201383949_Richards_Bay_201383949.1.24000",
+      "day": "2019-09-22",
+      "windows": 92,
+      "mean_score": 0.556100313849595
+    },
+    {
+      "site_id": 5,
+      "recorder": "URN_8321_8321.1.12000",
+      "day": "2024-04-22",
+      "windows": 96,
+      "mean_score": 0.15830397666472945
+    }
+  ],
+  "counts": {
+    "01_Richards_Bay": {
+      "rows": 1001174,
+      "rows_dropped": {
+        "negative": 654,
+        "nonfinite": 0,
+        "duration": 15713,
+        "total": 16350
+      },
+      "windows": 66744,
+      "recorders": [
+        "201383949_Richards_Bay_201383949.1.24000",
+        "5708_Richards_Bay_5708.1.24000",
+        "7005_Richards_Bay_7005.1.24000"
+      ]
+    },
+    "02_Durban": {
+      "rows": 44640,
+      "rows_dropped": {
+        "negative": 0,
+        "nonfinite": 0,
+        "duration": 0,
+        "total": 0
+      },
+      "windows": 2976,
+      "recorders": [
+        "8230_ST600_8230.1.48000"
+      ]
+    },
+    "03_Cape_Recife": {
+      "rows": 5928,
+      "rows_dropped": {
+        "negative": 0,
+        "nonfinite": 0,
+        "duration": 0,
+        "total": 0
+      },
+      "windows": 456,
+      "recorders": [
+        "8210_ST600_8210.1.48000"
+      ]
+    },
+    "04_Bird_Island": {
+      "rows": 47552,
+      "rows_dropped": {
+        "negative": 0,
+        "nonfinite": 0,
+        "duration": 32,
+        "total": 32
+      },
+      "windows": 3168,
+      "recorders": [
+        "URN.BirdIsland.2022_6509.1.24000",
+        "URN_8321_8321.1.12000"
+      ]
+    },
+    "05_St_Croix_Island": {
+      "rows": 250717,
+      "rows_dropped": {
+        "negative": 0,
+        "nonfinite": 0,
+        "duration": 130,
+        "total": 130
+      },
+      "windows": 16706,
+      "recorders": [
+        "URN.BirdIsland.2022_6509.1.24000",
+        "URN.StCroix.2022_6509.1.24000",
+        "URN_8321_8321.1.12000"
+      ]
+    },
+    "06_Riy_Banks": {
+      "rows": 4121,
+      "rows_dropped": {
+        "negative": 0,
+        "nonfinite": 0,
+        "duration": 0,
+        "total": 0
+      },
+      "windows": 317,
+      "recorders": [
+        "8230_ST600_8230.1.48000"
+      ]
+    },
+    "07_St_Francis": {
+      "rows": 169488,
+      "rows_dropped": {
+        "negative": 0,
+        "nonfinite": 0,
+        "duration": 1,
+        "total": 1
+      },
+      "windows": 3372,
+      "recorders": [
+        "SM2M_Cape_StFrancis_SM2M.1.48000"
+      ]
+    },
+    "09_Fish_Hoek": {
+      "rows": 53767,
+      "rows_dropped": {
+        "negative": 0,
+        "nonfinite": 0,
+        "duration": 1014,
+        "total": 1014
+      },
+      "windows": 5172,
+      "recorders": [
+        "ST300_201650217_ST201650217.1.96000",
+        "ST300_5344_ST5344.1.96000"
+      ]
+    },
+    "10_Sea_Point": {
+      "rows": 3660,
+      "rows_dropped": {
+        "negative": 0,
+        "nonfinite": 0,
+        "duration": 0,
+        "total": 0
+      },
+      "windows": 244,
+      "recorders": [
+        "ST300_201650217_ST201650217.1.96000"
+      ]
+    },
+    "13_Saldhana_Bay": {
+      "rows": 134732,
+      "rows_dropped": {
+        "negative": 0,
+        "nonfinite": 0,
+        "duration": 28,
+        "total": 28
+      },
+      "windows": 8986,
+      "recorders": [
+        "ST300_5344_ST5344.1.96000",
+        "ST500_5350_ST500_5350.1.48000"
+      ]
+    }
+  }
+}

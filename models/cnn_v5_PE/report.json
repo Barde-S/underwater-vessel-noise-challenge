@@ -1,0 +1,112 @@
+{
+  "simulator": "v5",
+  "prior": "P_E",
+  "prior_config": {
+    "p0": 0.7,
+    "family": "beta",
+    "a": 1,
+    "b": 3,
+    "log_snr_min_db": -25.0,
+    "log_snr_max_db": 15.0
+  },
+  "simulator_options": {
+    "mask_config": {
+      "none_probability": 0.2,
+      "max_missing": 0.5
+    },
+    "second_source_probability": 0.15,
+    "channel_config": {
+      "enabled": true,
+      "part_probability": 0.7,
+      "tilt_min_db_decade": -8.0,
+      "tilt_max_db_decade": 5.0,
+      "corner_min_hz": 20.0,
+      "corner_max_hz": 160.0,
+      "low_cut_max_db_octave": 18.0,
+      "low_cut_cap_db": 25.0,
+      "ripple_rho_min": 0.6,
+      "ripple_rho_max": 0.9,
+      "ripple_sigma_min_db": 1.0,
+      "ripple_sigma_max_db": 3.5,
+      "ripple_cap_db": 8.0
+    },
+    "hard_background_probability": 0.0,
+    "hard_background_config": {
+      "ratio_min_db": -20.0,
+      "ratio_max_db": 5.0,
+      "envelope_probability": 0.5
+    },
+    "background_channel_probability": 0.0,
+    "background_channel_config": {
+      "enabled": true,
+      "part_probability": 0.7,
+      "tilt_min_db_decade": -4.0,
+      "tilt_max_db_decade": 3.0,
+      "corner_min_hz": 20.0,
+      "corner_max_hz": 100.0,
+      "low_cut_max_db_octave": 8.0,
+      "low_cut_cap_db": 12.0,
+      "ripple_rho_min": 0.6,
+      "ripple_rho_max": 0.9,
+      "ripple_sigma_min_db": 0.5,
+      "ripple_sigma_max_db": 2.0,
+      "ripple_cap_db": 5.0
+    },
+    "ambient_mode": "mean_flat",
+    "jitter_mode": "correlated",
+    "shared_draws": false
+  },
+  "training_generators": [
+    "vtuad+place",
+    "vtuad+minute_summary",
+    "vtuad+spectrum_envelope",
+    "vtuad+tile_full",
+    "vtuad_ambient",
+    "parametric",
+    "selfblend",
+    "vtuad+two_spectrum"
+  ],
+  "n_per_generator": 10000,
+  "n_train": 80000,
+  "train_mean": 0.07492560893297195,
+  "zero_rate": 0.70115,
+  "shrink": {
+    "k": 0.18,
+    "centre": 0.07492560893297195,
+    "criterion": "regret_vtuad",
+    "worst_fold": "vtuad+spectrum_envelope",
+    "logo_npz": "out/logo_cnn_v5_P_E.npz",
+    "rule": "share = clip(centre + k * (model - centre), 0, 1). k comes from LOGO validation and centre is the simulated training mean."
+  },
+  "k_rule": "regret_vtuad",
+  "k_fixed": null,
+  "epochs": 20,
+  "batch_size": 256,
+  "lr": 0.001,
+  "weight_decay": 0.0001,
+  "device": "cuda",
+  "seed": 7,
+  "loss_history": [
+    0.16120522768497467,
+    0.13918881301879882,
+    0.12419920930862427,
+    0.11379378474950791,
+    0.1066250531077385,
+    0.10167652250528336,
+    0.09901530208587646,
+    0.09570093011856079,
+    0.09427530665397645,
+    0.09340464625358581,
+    0.0904247314453125,
+    0.0888964148759842,
+    0.08897864987850189,
+    0.08660328097343445,
+    0.08571269137859344,
+    0.08464999563694,
+    0.08431384663581848,
+    0.0819565223455429,
+    0.0820246936559677,
+    0.08137942547798156
+  ],
+  "seconds": 418.3022068839998
+}

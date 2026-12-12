@@ -1,0 +1,8 @@
+{
+  "k": 0.18,
+  "centre": 0.07492560893297195,
+  "criterion": "regret_vtuad",
+  "worst_fold": "vtuad+spectrum_envelope",
+  "logo_npz": "out/logo_cnn_v5_P_E.npz",
+  "rule": "share = clip(centre + k * (model - centre), 0, 1). k comes from LOGO validation and centre is the simulated training mean."
+}
